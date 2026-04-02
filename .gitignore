@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Hassas dosyalar - GIT'E PUSH EDİLMEZ
+.env
+config.py
+client_secrets.json
+token.pickle
+
+# Medya ve çıktı dosyaları
+temp/
+output/
+reports/
+*.mp4
+*.mp3
+*.vtt
+*.png
+*.jpg
+*.xlsx
+
+# Log dosyaları
+execution_output*.txt
+output*.txt
+
+# IDE
+.vs/
+.vscode/
+.idea/
